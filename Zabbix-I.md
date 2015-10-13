@@ -15,3 +15,5 @@ Email : nejpoužívanější forma notifikace. Vyžaduje externí SMTP server s 
 SMS : oficiálně podpora pouze GSM modemů připojených přes sériový port. Lze také použít externí nástroj gnokii viz následující návod
 Ez Texting :komerční služba sloužící k posílání krátkých textových zpráv (v době psaní článku je možné používat pouze v USA nebo Kanadě)
 Externí skript : možnost využití externího skriptu / nástroje pro notifikaci. Podrobné používání si vysvětlíme později
+
+Zjistit jak dohlížet na wireless přes open wrt
